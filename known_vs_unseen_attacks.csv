@@ -1,0 +1,5 @@
+Model,Recall on KNOWN attack types,Recall on UNSEEN attack types
+Logistic Regression,0.713,0.41
+Decision Tree,0.755,0.383
+Random Forest,0.769,0.234
+Isolation Forest,0.695,0.622
